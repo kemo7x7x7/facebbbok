@@ -1,0 +1,509 @@
+{
+  "8936322351": {
+    "selected_country": "Zimbabwe_439ae5",
+    "selected_numbers": [
+      "263784325673",
+      "263786122495",
+      "263781339564"
+    ],
+    "selected_number": "263784325673",
+    "flag": "<tg-emoji emoji-id='5294422158762592930'>🇿🇼</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 03:20:15.357268",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-23"
+  },
+  "6678179112": {
+    "selected_country": "Norway_bc7cac",
+    "selected_numbers": [
+      "4795791192",
+      "4745652918",
+      "4741309690"
+    ],
+    "selected_number": "4795791192",
+    "flag": "<tg-emoji emoji-id='5291761718580502030'>🇳🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "TikTok",
+    "joined": "2026-10-24 02:43:52.849290",
+    "activations": 1,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8667579170": {
+    "platform": "WhatsApp"
+  },
+  "8706182117": {
+    "platform": "WhatsApp"
+  },
+  "6990442804": {
+    "selected_country": "Tanzania, United Republic of_6e3a59",
+    "selected_numbers": [
+      "255613247186",
+      "255613247251",
+      "255613247580"
+    ],
+    "selected_number": "255613247186",
+    "flag": "<tg-emoji emoji-id='5292146096678658977'>🇹🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 13:09:18.601898",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8792926691": {
+    "selected_country": "Jordan_262216",
+    "selected_numbers": [
+      "962777716624",
+      "962772317295",
+      "962775016420"
+    ],
+    "selected_number": "962777716624",
+    "flag": "<tg-emoji emoji-id='5291988613112814801'>🇯🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 02:55:00.395743",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8461406656": {
+    "platform": "WhatsApp"
+  },
+  "5461037574": {
+    "selected_country": "Zimbabwe_439ae5",
+    "selected_numbers": [
+      "263783228786",
+      "263784194715",
+      "263784994296"
+    ],
+    "selected_number": "263783228786",
+    "flag": "<tg-emoji emoji-id='5294422158762592930'>🇿🇼</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-24 04:18:32.100049",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8408626144": {
+    "selected_country": "Norway_bc7cac",
+    "selected_numbers": [
+      "4746562287",
+      "4740400150",
+      "4799429428"
+    ],
+    "selected_number": "4746562287",
+    "flag": "<tg-emoji emoji-id='5291761718580502030'>🇳🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 03:14:07.520359",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8379417555": {
+    "selected_country": "Jordan_262216",
+    "selected_numbers": [
+      "962770578131",
+      "962771082643",
+      "962778701975"
+    ],
+    "selected_number": "962770578131",
+    "flag": "<tg-emoji emoji-id='5291988613112814801'>🇯🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 04:17:12.994801",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7535573414": {
+    "selected_country": "Algeria_8f8924",
+    "selected_numbers": [
+      "213549602591",
+      "213549697410",
+      "213549611694"
+    ],
+    "selected_number": "213549602591",
+    "flag": "<tg-emoji emoji-id='5294048127240655242'>🇩🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-24 04:29:41.661420",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8519476220": {
+    "selected_country": "Haiti_410093",
+    "selected_numbers": [
+      "50933303008",
+      "50933302703",
+      "50932589686"
+    ],
+    "selected_number": "50933303008",
+    "flag": "<tg-emoji emoji-id='5976439987292346381'>🇭🇹</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-25 12:22:06.316851",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7103880219": {
+    "selected_country": "Germany_818301",
+    "selected_numbers": [
+      "491797894515",
+      "491797889744",
+      "491797857728"
+    ],
+    "selected_number": "491797894515",
+    "flag": "<tg-emoji emoji-id='5292013274815028523'>🇩🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 04:37:05.626348",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7792640891": {
+    "selected_country": "Algeria_8f8924",
+    "selected_numbers": [
+      "213549624964",
+      "213549650940",
+      "213549653267"
+    ],
+    "selected_number": "213549624964",
+    "flag": "<tg-emoji emoji-id='5294048127240655242'>🇩🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-24 04:59:12.645311",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7214113796": {
+    "selected_country": "Peru_22f493",
+    "selected_numbers": [
+      "51931529183",
+      "51925057229",
+      "51930564493"
+    ],
+    "selected_number": "51931529183",
+    "flag": "<tg-emoji emoji-id='5976420350701869282'>🇵🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 05:43:40.082205",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8273000576": {
+    "selected_country": "Senegal_c4c410",
+    "selected_numbers": [
+      "221771398271",
+      "221789764928",
+      "221775283301"
+    ],
+    "selected_number": "221771398271",
+    "flag": "<tg-emoji emoji-id='5292087023698466689'>🇸🇳</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 07:25:32.980797",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8252584782": {
+    "selected_country": "Jordan_ea183d",
+    "selected_numbers": [
+      "962779013682",
+      "962770385139",
+      "962779262835"
+    ],
+    "selected_number": "962779013682",
+    "flag": "<tg-emoji emoji-id='5291988613112814801'>🇯🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-25 06:03:15.367114",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8924768549": {
+    "selected_country": "Tanzania, United Republic of_6e3a59",
+    "selected_numbers": [
+      "255613247687",
+      "255613247581",
+      "255613247251"
+    ],
+    "selected_number": "255613247687",
+    "flag": "<tg-emoji emoji-id='5292146096678658977'>🇹🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Facebook",
+    "joined": "2026-10-24 08:07:48.021469",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7513323925": {
+    "platform": "WhatsApp"
+  },
+  "7884066971": {
+    "selected_country": "Germany_818301",
+    "selected_numbers": [
+      "491797886778",
+      "491797880458",
+      "491797820709"
+    ],
+    "selected_number": "491797886778",
+    "flag": "<tg-emoji emoji-id='5292013274815028523'>🇩🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 08:40:55.430698",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8222058516": {
+    "selected_country": "Senegal_c4c410",
+    "selected_numbers": [
+      "221785191733",
+      "221770868987",
+      "221784302975"
+    ],
+    "selected_number": "221785191733",
+    "flag": "<tg-emoji emoji-id='5292087023698466689'>🇸🇳</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 09:31:57.495328",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7624246363": {
+    "selected_country": "Venezuela, Bolivarian Republic of_b45f3a",
+    "selected_numbers": [
+      "584268900509",
+      "584265971519",
+      "584163561928"
+    ],
+    "selected_number": "584268900509",
+    "flag": "<tg-emoji emoji-id='5294476442854247878'>🇻🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 10:07:28.964491",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7113638073": {
+    "selected_country": "Senegal_c4c410",
+    "selected_numbers": [
+      "221784368344",
+      "221782470565",
+      "221782477258"
+    ],
+    "selected_number": "221784368344",
+    "flag": "<tg-emoji emoji-id='5292087023698466689'>🇸🇳</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 11:39:25.098776",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8264962823": {
+    "selected_country": "Germany_818301",
+    "selected_numbers": [
+      "491797845681",
+      "491797836861",
+      "491797896924"
+    ],
+    "selected_number": "491797845681",
+    "flag": "<tg-emoji emoji-id='5292013274815028523'>🇩🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 11:42:45.360133",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7633714504": {
+    "selected_country": "Algeria_8f8924",
+    "selected_numbers": [
+      "213549625540",
+      "213549621143",
+      "213549642536"
+    ],
+    "selected_number": "213549625540",
+    "flag": "<tg-emoji emoji-id='5294048127240655242'>🇩🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-24 12:33:53.016591",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7805309326": {
+    "selected_country": "Peru_22f493",
+    "selected_numbers": [
+      "51969732333",
+      "51929219284",
+      "51927181862"
+    ],
+    "selected_number": "51969732333",
+    "flag": "<tg-emoji emoji-id='5976420350701869282'>🇵🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 14:15:03.668232",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "7815983585": {
+    "selected_country": "Peru_22f493",
+    "selected_numbers": [
+      "51928120885",
+      "51921781729",
+      "51925297254"
+    ],
+    "selected_number": "51928120885",
+    "flag": "<tg-emoji emoji-id='5976420350701869282'>🇵🇪</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-24 18:03:20.457030",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "5731487668": {
+    "selected_country": "Algeria_8f8924",
+    "selected_numbers": [
+      "213549684857",
+      "213549658146",
+      "213549696558"
+    ],
+    "selected_number": "213549684857",
+    "flag": "<tg-emoji emoji-id='5294048127240655242'>🇩🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-24 18:51:33.054422",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-24"
+  },
+  "8744588287": {
+    "selected_country": "Unknown_54d6c4",
+    "selected_numbers": [
+      "393669833125",
+      "393669841185",
+      "393669835151"
+    ],
+    "selected_number": "393669833125",
+    "flag": "<tg-emoji emoji-id='5291826830284709120'>🇮🇹</tg-emoji>",
+    "service": "WS",
+    "platform": "Facebook",
+    "joined": "2026-10-26 00:27:49.537073",
+    "activations": 1,
+    "language": "ar",
+    "join_date": "2026-10-26"
+  },
+  "6496864817": {
+    "selected_country": "Jordan_ea183d",
+    "selected_numbers": [
+      "962779105973",
+      "962779011910",
+      "962779532263"
+    ],
+    "selected_number": "962779105973",
+    "flag": "<tg-emoji emoji-id='5291988613112814801'>🇯🇴</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-25 07:52:47.655106",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-25"
+  },
+  "7689428554": {
+    "platform": "WhatsApp"
+  },
+  "1963297641": {
+    "platform": "Facebook"
+  },
+  "5682852173": {
+    "platform": "WhatsApp"
+  },
+  "6778723037": {
+    "selected_country": "Unknown_54d6c4",
+    "selected_numbers": [
+      "393669863231",
+      "393669861215",
+      "393669885866"
+    ],
+    "selected_number": "393669863231",
+    "flag": "<tg-emoji emoji-id='5291826830284709120'>🇮🇹</tg-emoji>",
+    "service": "WS",
+    "platform": "WhatsApp",
+    "joined": "2026-10-26 00:21:47.946739",
+    "activations": 1,
+    "language": "ar",
+    "join_date": "2026-10-25"
+  },
+  "8760196633": {
+    "selected_country": "Algeria_8f8924",
+    "selected_numbers": [
+      "213549677613",
+      "213549671201",
+      "213549641870"
+    ],
+    "selected_number": "213549677613",
+    "flag": "<tg-emoji emoji-id='5294048127240655242'>🇩🇿</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-26 00:35:49.614158",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-26"
+  },
+  "8476191452": {
+    "selected_country": "Zimbabwe_439ae5",
+    "selected_numbers": [
+      "263786940927",
+      "263782247199",
+      "263780225996"
+    ],
+    "selected_number": "263786940927",
+    "flag": "<tg-emoji emoji-id='5294422158762592930'>🇿🇼</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-26 00:21:39.333146",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-26"
+  },
+  "8840599639": {
+    "selected_country": "Zimbabwe_439ae5",
+    "selected_numbers": [
+      "263785560564",
+      "263786993568",
+      "263781735493"
+    ],
+    "selected_number": "263785560564",
+    "flag": "<tg-emoji emoji-id='5294422158762592930'>🇿🇼</tg-emoji>",
+    "service": "WS",
+    "platform": "Telegram",
+    "joined": "2026-10-26 00:25:04.571996",
+    "activations": 0,
+    "language": "ar",
+    "join_date": "2026-10-26"
+  },
+  "8760378513": {
+    "platform": "Facebook"
+  },
+  "6975296902": {
+    "platform": "Telegram"
+  }
+}

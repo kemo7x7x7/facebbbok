@@ -1,0 +1,17 @@
+{
+  "CN_SMS": {
+    "logged_in": true,
+    "time": "2026-10-23T23:17:17.307149",
+    "api_url": "http://158.51.78.74/api/messages/cdr",
+    "accounts": [
+      {
+        "id": "061188a9-c162-409b-989d-4c02d57ff750",
+        "api_token": "CN-W2XDYE0C"
+      }
+    ],
+    "name": "CN SMS",
+    "check_interval": 5,
+    "timeout": 30,
+    "enabled": true
+  }
+}
